@@ -1,0 +1,17 @@
+* {
+    background-color: rgb(46, 48, 48);
+}
+
+body{
+    color: antiquewhite;
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+    align-items: center;
+}
+button{
+    background-color: antiquewhite;
+    color: rgb(27, 27, 27);
+    scale: 2;
+  
+}

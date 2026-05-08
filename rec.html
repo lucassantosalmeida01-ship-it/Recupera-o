@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="rec.css">
+    <title>Recuperação</title>
+</head>
+
+<body>
+    <main>
+        <h1>Frase</h1>
+        <p id="msg">Bom Dia</p>
+
+        <button onclick ="clicar()" id="click">clicar</button>
+    </main>
+    <script>
+        function clicar() {
+            document.querySelector("#click").textContent = "clicado"
+            document.querySelector("#msg").textContent = "Meu esforço não é mínimo, professor"
+        }
+
+    </script>
+
+</body>
+
+</html>
